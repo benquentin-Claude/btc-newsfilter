@@ -20,22 +20,30 @@
  "calendar": [
   {
    "country": "USD",
-   "date": "2026-11-25T08:30:00-05:00",
+   "date": "2026-12-04T08:30:00-05:00",
    "forecast": "0.3%",
    "impact": "High",
-   "previous": "0.3%",
-   "title": "Core PCE Price Index m/m"
+   "previous": "0.4%",
+   "title": "Average Hourly Earnings m/m"
   },
   {
    "country": "USD",
-   "date": "2026-11-25T08:30:00-05:00",
-   "forecast": "3.5%",
+   "date": "2026-12-04T08:30:00-05:00",
+   "forecast": "92K",
    "impact": "High",
-   "previous": "3.4%",
-   "title": "Prelim GDP q/q"
+   "previous": "165K",
+   "title": "Non-Farm Employment Change"
+  },
+  {
+   "country": "USD",
+   "date": "2026-12-04T08:30:00-05:00",
+   "forecast": "4.1%",
+   "impact": "High",
+   "previous": "4.1%",
+   "title": "Unemployment Rate"
   }
  ],
- "calendar_fetched": "2026-11-29T01:34:10.625615+00:00",
+ "calendar_fetched": "2026-11-29T09:26:09.891462+00:00",
  "seen": {},
  "warned": [
   "2026-10-14T08:30:00-04:00|Core CPI m/m",
