@@ -20,30 +20,70 @@
  "calendar": [
   {
    "country": "USD",
-   "date": "2026-12-04T08:30:00-05:00",
-   "forecast": "0.3%",
+   "date": "2026-12-09T14:00:00-05:00",
+   "forecast": "4.25%",
+   "impact": "High",
+   "previous": "4.00%",
+   "title": "Federal Funds Rate"
+  },
+  {
+   "country": "USD",
+   "date": "2026-12-09T14:00:00-05:00",
+   "forecast": "",
+   "impact": "High",
+   "previous": "",
+   "title": "FOMC Economic Projections"
+  },
+  {
+   "country": "USD",
+   "date": "2026-12-09T14:00:00-05:00",
+   "forecast": "",
+   "impact": "High",
+   "previous": "",
+   "title": "FOMC Statement"
+  },
+  {
+   "country": "USD",
+   "date": "2026-12-09T14:30:00-05:00",
+   "forecast": "",
+   "impact": "High",
+   "previous": "",
+   "title": "FOMC Press Conference"
+  },
+  {
+   "country": "USD",
+   "date": "2026-12-10T08:30:00-05:00",
+   "forecast": "0.2%",
+   "impact": "High",
+   "previous": "0.3%",
+   "title": "Core CPI m/m"
+  },
+  {
+   "country": "USD",
+   "date": "2026-12-10T08:30:00-05:00",
+   "forecast": "2.9%",
+   "impact": "High",
+   "previous": "2.6%",
+   "title": "Core CPI y/y"
+  },
+  {
+   "country": "USD",
+   "date": "2026-12-10T08:30:00-05:00",
+   "forecast": "-0.1%",
    "impact": "High",
    "previous": "0.4%",
-   "title": "Average Hourly Earnings m/m"
+   "title": "CPI m/m"
   },
   {
    "country": "USD",
-   "date": "2026-12-04T08:30:00-05:00",
-   "forecast": "92K",
+   "date": "2026-12-10T08:30:00-05:00",
+   "forecast": "3.7%",
    "impact": "High",
-   "previous": "165K",
-   "title": "Non-Farm Employment Change"
-  },
-  {
-   "country": "USD",
-   "date": "2026-12-04T08:30:00-05:00",
-   "forecast": "4.1%",
-   "impact": "High",
-   "previous": "4.1%",
-   "title": "Unemployment Rate"
+   "previous": "3.7%",
+   "title": "CPI y/y"
   }
  ],
- "calendar_fetched": "2026-12-06T02:44:50.040254+00:00",
+ "calendar_fetched": "2026-12-06T10:58:16.730593+00:00",
  "seen": {},
  "warned": [
   "2026-10-14T08:30:00-04:00|Core CPI m/m",
