@@ -83,7 +83,7 @@
    "title": "CPI y/y"
   }
  ],
- "calendar_fetched": "2026-12-09T05:30:43.956370+00:00",
+ "calendar_fetched": "2026-12-09T19:26:11.928348+00:00",
  "seen": {},
  "warned": [
   "2026-10-14T08:30:00-04:00|Core CPI m/m",
@@ -98,6 +98,7 @@
   "2026-10-28T14:30:00-04:00|FOMC Press Conference",
   "2026-10-29T08:30:00-04:00|Advance GDP q/q",
   "2026-10-29T08:30:00-04:00|Core PCE Price Index m/m",
-  "2026-11-03T10:16:00-05:00|Congressional Elections"
+  "2026-11-03T10:16:00-05:00|Congressional Elections",
+  "2026-12-09T14:30:00-05:00|FOMC Press Conference"
  ]
 }
