@@ -20,70 +20,38 @@
  "calendar": [
   {
    "country": "USD",
-   "date": "2026-12-09T14:00:00-05:00",
-   "forecast": "4.25%",
-   "impact": "High",
-   "previous": "4.00%",
-   "title": "Federal Funds Rate"
-  },
-  {
-   "country": "USD",
-   "date": "2026-12-09T14:00:00-05:00",
-   "forecast": "",
-   "impact": "High",
-   "previous": "",
-   "title": "FOMC Economic Projections"
-  },
-  {
-   "country": "USD",
-   "date": "2026-12-09T14:00:00-05:00",
-   "forecast": "",
-   "impact": "High",
-   "previous": "",
-   "title": "FOMC Statement"
-  },
-  {
-   "country": "USD",
-   "date": "2026-12-09T14:30:00-05:00",
-   "forecast": "",
-   "impact": "High",
-   "previous": "",
-   "title": "FOMC Press Conference"
-  },
-  {
-   "country": "USD",
-   "date": "2026-12-10T08:30:00-05:00",
+   "date": "2026-12-15T08:30:00-05:00",
    "forecast": "0.2%",
    "impact": "High",
    "previous": "0.3%",
-   "title": "Core CPI m/m"
+   "title": "Core PPI m/m"
   },
   {
    "country": "USD",
-   "date": "2026-12-10T08:30:00-05:00",
-   "forecast": "2.9%",
+   "date": "2026-12-15T08:30:00-05:00",
+   "forecast": "-0.2%",
    "impact": "High",
-   "previous": "2.6%",
-   "title": "Core CPI y/y"
+   "previous": "0.3%",
+   "title": "PPI m/m"
   },
   {
    "country": "USD",
-   "date": "2026-12-10T08:30:00-05:00",
+   "date": "2026-12-16T08:30:00-05:00",
    "forecast": "-0.1%",
    "impact": "High",
-   "previous": "0.4%",
-   "title": "CPI m/m"
+   "previous": "0.6%",
+   "title": "Core Retail Sales m/m"
   },
   {
    "country": "USD",
-   "date": "2026-12-10T08:30:00-05:00",
-   "forecast": "3.7%",
+   "date": "2026-12-16T08:30:00-05:00",
+   "forecast": "0.0%",
    "impact": "High",
-   "previous": "3.7%",
-   "title": "CPI y/y"
+   "previous": "0.2%",
+   "title": "Retail Sales m/m"
   }
  ],
- "calendar_fetched": "2026-12-13T01:26:06.104522+00:00",
+ "calendar_fetched": "2026-12-13T14:56:20.134502+00:00",
  "seen": {},
  "warned": [
   "2026-10-14T08:30:00-04:00|Core CPI m/m",
