@@ -29,7 +29,7 @@
   {
    "country": "USD",
    "date": "2026-12-15T08:30:00-05:00",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "impact": "High",
    "previous": "0.3%",
    "title": "PPI m/m"
@@ -51,7 +51,7 @@
    "title": "Retail Sales m/m"
   }
  ],
- "calendar_fetched": "2026-12-14T05:32:23.158714+00:00",
+ "calendar_fetched": "2026-12-14T23:25:39.818010+00:00",
  "seen": {},
  "warned": [
   "2026-10-14T08:30:00-04:00|Core CPI m/m",
