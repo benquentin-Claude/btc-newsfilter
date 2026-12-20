@@ -20,38 +20,22 @@
  "calendar": [
   {
    "country": "USD",
-   "date": "2026-12-15T08:30:00-05:00",
+   "date": "2026-12-23T08:30:00-05:00",
    "forecast": "0.2%",
    "impact": "High",
    "previous": "0.3%",
-   "title": "Core PPI m/m"
+   "title": "Core PCE Price Index m/m"
   },
   {
    "country": "USD",
-   "date": "2026-12-15T08:30:00-05:00",
-   "forecast": "-0.1%",
+   "date": "2026-12-23T08:30:00-05:00",
+   "forecast": "4.3%",
    "impact": "High",
-   "previous": "0.3%",
-   "title": "PPI m/m"
-  },
-  {
-   "country": "USD",
-   "date": "2026-12-16T08:30:00-05:00",
-   "forecast": "-0.1%",
-   "impact": "High",
-   "previous": "0.6%",
-   "title": "Core Retail Sales m/m"
-  },
-  {
-   "country": "USD",
-   "date": "2026-12-16T08:30:00-05:00",
-   "forecast": "0.0%",
-   "impact": "High",
-   "previous": "0.2%",
-   "title": "Retail Sales m/m"
+   "previous": "4.3%",
+   "title": "Final GDP q/q"
   }
  ],
- "calendar_fetched": "2026-12-20T02:22:01.735023+00:00",
+ "calendar_fetched": "2026-12-20T08:39:12.836202+00:00",
  "seen": {},
  "warned": [
   "2026-10-14T08:30:00-04:00|Core CPI m/m",
