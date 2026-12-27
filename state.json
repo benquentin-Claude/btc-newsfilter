@@ -20,22 +20,14 @@
  "calendar": [
   {
    "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "forecast": "0.2%",
+   "date": "2026-12-30T14:00:00-05:00",
+   "forecast": "",
    "impact": "High",
-   "previous": "0.3%",
-   "title": "Core PCE Price Index m/m"
-  },
-  {
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "forecast": "4.3%",
-   "impact": "High",
-   "previous": "4.3%",
-   "title": "Final GDP q/q"
+   "previous": "",
+   "title": "FOMC Meeting Minutes"
   }
  ],
- "calendar_fetched": "2026-12-27T02:27:15.865536+00:00",
+ "calendar_fetched": "2026-12-27T09:19:41.806183+00:00",
  "seen": {},
  "warned": [
   "2026-10-14T08:30:00-04:00|Core CPI m/m",
